@@ -2,8 +2,7 @@
 
 
 Here I address wether the pseudo-random number generator called `ISAAC`, is really cryptographically secure.  
-In other words, is it a CSPRNG, or just a PRNG?  More pragmatically, what follows should scare you enough to 
-not use ISAAC in any serious security scenario. 
+In other words, is it a CSPRNG, or just a PRNG?  What follows should scare you enough to stop you from using ISAAC in any serious security scenario. 
 
 In the designer's own words : 
 
