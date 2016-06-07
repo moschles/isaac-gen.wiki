@@ -20,3 +20,6 @@ Although two academics, Aumasson and Pudovkina, analyzed ISAAC,  the generator h
 Bob Jenkins wrote this random number generator, and then turned to the general internet community, offering a large monetary reward for _"anyone who could break this cipher"._   That methodology is not (I repeat **NOT**) how professional cryptography proceeds in 2016.  At the worst, Jenkins producing a cash reward to _"break my cipher"_ would indicate that he himself is not completely confident about its security. 
 
 Sourcecode for ISAAC says that Jenkins has "copyrighted" the code, right next to saying it is in the Public Domain. That makes no sense in our age of formal licensing, which goes to show how old this algorithm really is.
+
+----
+It is not the 1990s anymore. The ISAAC generator is a trip down memory lane. It is more interesting than useful, and represents a wayside stop -- a mile marker -- for those travelers passing over the history of cryptography.
